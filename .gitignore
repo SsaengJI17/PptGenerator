@@ -1,0 +1,11 @@
+original.pptx
+albatour2_redesigned_calcom*.pptx
+albatour2_redesigned_calcom*.pdf
+~$*.pptx
+*.tmp
+__pycache__/
+*.pyc
+outputs/**
+!outputs/
+!outputs/albatour2-redesign/
+!outputs/albatour2-redesign/issue_notes.md
